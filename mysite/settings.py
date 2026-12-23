@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-yr@s4miag78=g-a20t&q@84@!8a@0%n!+e132ih6w+s(5%+8-('
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', 'a710240096.pythonanywhere.com']
 
 
 # Application definition
@@ -37,15 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-<<<<<<< HEAD
-    'blog'
-=======
     'blog',
-<<<<<<< HEAD
     'tinymce',
-=======
->>>>>>> upstream/main
->>>>>>> 457957e0c03b7a51067c702bf18ec1581aeec13f
 ]
 
 MIDDLEWARE = [
@@ -124,19 +117,17 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/4.2/howto/static-files/
 
-STATIC_URL = 'static/'
+STATIC_URL = '/static/'
+STATIC_ROOT = BASE_DIR / 'static'
 
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
-<<<<<<< HEAD
 LOGIN_REDIRECT_URL = '/'
+LOGOUT_REDIRECT_URL = '/'
 
 # Konfigurasi untuk file yang diunggah pengguna
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
-=======
-
->>>>>>> 457957e0c03b7a51067c702bf18ec1581aeec13f
