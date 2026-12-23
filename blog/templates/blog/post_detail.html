@@ -4,14 +4,11 @@
     <div class="col-lg-10 mx-auto">
       <!-- Judul Postingan -->
       <h1 class="display-5">{{ post.title }}</h1>
+      <!-- prettier-ignore -->
       <p class="text-muted">
-        Oleh: {{ post.author }} | Dipublikasi: {{ post.published_date }} {% if
-        user.is_authenticated %}
-        <a
-          class="btn btn-outline-secondary btn-sm"
-          href="{% url 'post_edit' pk=post.pk %}"
-          >Edit</a
-        >
+        Oleh: {{ post.author }} | Dipublikasi: {{ post.published_date }}
+        {% if user.is_authenticated %}
+          <a class="btn btn-outline-secondary btn-sm" href="{% url 'post_edit' pk=post.pk %}">Edit</a>
         {% endif %}
       </p>
 
